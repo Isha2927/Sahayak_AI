@@ -1,0 +1,325 @@
+[
+  {
+    "title": "Aadhaar Enrollment",
+    "text": "Aadhaar is a 12-digit unique identity number issued by UIDAI.",
+    "steps": [
+      "Visit nearest Aadhaar Enrollment Center",
+      "Fill enrollment form",
+      "Submit identity and address proof",
+      "Provide biometric data",
+      "Receive acknowledgment slip",
+      "Aadhaar delivered by post"
+    ],
+    "documents": [
+      "Proof of identity",
+      "Proof of address",
+      "Date of birth proof"
+    ],
+    "eligibility": "All residents of India",
+    "source": "https://uidai.gov.in"
+  },
+
+  {
+    "title": "PAN Card ",
+    "text": "Permanent Account Number is required for tax purposes.",
+    "steps": [
+      "Visit incometax.gov.in",
+      "Select Apply for PAN",
+      "Fill Form 49A",
+      "Upload documents",
+      "Pay application fee",
+      "Submit form",
+      "Receive PAN card by post"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Date of birth proof",
+      "Photograph"
+    ],
+    "eligibility": "Any Indian citizen or entity",
+    "source": "https://www.incometax.gov.in"
+  },
+
+  {
+    "title": "Passport Application",
+    "text": "Passport is required for international travel.",
+    "steps": [
+      "Register on passportindia.gov.in",
+      "Fill application form",
+      "Pay fee",
+      "Schedule appointment",
+      "Visit Passport Seva Kendra",
+      "Police verification",
+      "Receive passport"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Birth certificate"
+    ],
+    "eligibility": "Indian citizens",
+    "source": "https://www.passportindia.gov.in"
+  },
+
+  {
+    "title": "Voter ID Application",
+    "text": "Voter ID allows citizens to vote in elections.",
+    "steps": [
+      "Visit voter portal",
+      "Fill Form 6",
+      "Upload documents",
+      "Submit application",
+      "Verification by authorities",
+      "Receive Voter ID"
+    ],
+    "documents": [
+      "Age proof",
+      "Address proof",
+      "Photo"
+    ],
+    "eligibility": "Citizens aged 18 years and above",
+    "source": "https://eci.gov.in"
+  },
+
+  {
+    "title": "Driving License Application",
+    "text": "Driving license is required to drive legally.",
+    "steps": [
+      "Apply on Parivahan portal",
+      "Fill application form",
+      "Upload documents",
+      "Pay fee",
+      "Schedule test",
+      "Pass driving test",
+      "Receive license"
+    ],
+    "documents": [
+      "Age proof",
+      "Address proof",
+      "Learner license"
+    ],
+    "eligibility": "Citizens meeting age requirements",
+    "source": "https://parivahan.gov.in"
+  },
+
+  {
+    "title": "Birth Certificate",
+    "text": "Birth certificate records birth details.",
+    "steps": [
+      "Apply at local municipal office",
+      "Submit birth details",
+      "Provide hospital proof",
+      "Verification",
+      "Receive certificate"
+    ],
+    "documents": [
+      "Hospital record",
+      "Parent identity proof"
+    ],
+    "eligibility": "All newborns",
+    "source": "https://crsorgi.gov.in"
+  },
+
+  {
+    "title": "Income Certificate",
+    "text": "Income certificate proves income status.",
+    "steps": [
+      "Apply on state portal",
+      "Fill application",
+      "Upload documents",
+      "Submit application",
+      "Verification",
+      "Receive certificate"
+    ],
+    "documents": [
+      "Income proof",
+      "Address proof",
+      "Identity proof"
+    ],
+    "eligibility": "Residents requiring income proof",
+    "source": "https://india.gov.in"
+  },
+
+  {
+    "title": "Caste Certificate",
+    "text": "Caste certificate verifies social category.",
+    "steps": [
+      "Apply online or at office",
+      "Fill application form",
+      "Upload documents",
+      "Verification",
+      "Receive certificate"
+    ],
+    "documents": [
+      "Caste proof",
+      "Address proof",
+      "Identity proof"
+    ],
+    "eligibility": "Eligible caste groups",
+    "source": "https://india.gov.in"
+  },
+
+  {
+    "title": "Domicile Certificate",
+    "text": "Domicile certificate proves residency.",
+    "steps": [
+      "Apply on state portal",
+      "Submit application",
+      "Upload documents",
+      "Verification",
+      "Receive certificate"
+    ],
+    "documents": [
+      "Residence proof",
+      "Identity proof"
+    ],
+    "eligibility": "Residents of the state",
+    "source": "https://india.gov.in"
+  },
+
+  {
+    "title": "PM Kisan Scheme",
+    "text": "Provides financial support to farmers.",
+    "steps": [
+      "Register on PM Kisan portal",
+      "Fill details",
+      "Upload documents",
+      "Submit application",
+      "Verification",
+      "Receive installments"
+    ],
+    "documents": [
+      "Land records",
+      "Identity proof",
+      "Bank details"
+    ],
+    "eligibility": "Small and marginal farmers",
+    "source": "https://pmkisan.gov.in"
+  },
+
+  {
+    "title": "PM Awas Yojana",
+    "text": "Provides affordable housing support.",
+    "steps": [
+      "Apply on PMAY portal",
+      "Fill application form",
+      "Upload documents",
+      "Verification",
+      "Approval",
+      "Receive subsidy"
+    ],
+    "documents": [
+      "Income proof",
+      "Property details",
+      "Identity proof"
+    ],
+    "eligibility": "Eligible low-income families",
+    "source": "https://pmaymis.gov.in"
+  },
+
+  {
+    "title": "Ayushman Bharat PM-JAY",
+    "text": "Provides health insurance coverage.",
+    "steps": [
+      "Check eligibility on PM-JAY portal",
+      "Register beneficiary",
+      "Verify details",
+      "Receive health card",
+      "Use at empanelled hospitals"
+    ],
+    "documents": [
+      "Identity proof",
+      "Family details"
+    ],
+    "eligibility": "Economically weaker families",
+    "source": "https://pmjay.gov.in"
+  },
+
+  {
+    "title": "PM Jan Dhan Yojana",
+    "text": "Financial inclusion scheme for banking access.",
+    "steps": [
+      "Visit bank branch",
+      "Fill account opening form",
+      "Submit documents",
+      "Verification",
+      "Receive account details"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof"
+    ],
+    "eligibility": "All citizens",
+    "source": "https://pmjdy.gov.in"
+  },
+
+  {
+    "title": "Ujjwala Yojana",
+    "text": "Provides LPG connections to poor households.",
+    "steps": [
+      "Apply at LPG distributor",
+      "Submit documents",
+      "Verification",
+      "Receive LPG connection"
+    ],
+    "documents": [
+      "BPL certificate",
+      "Identity proof",
+      "Address proof"
+    ],
+    "eligibility": "Women from BPL households",
+    "source": "https://pmuy.gov.in"
+  },
+
+{
+  "title": "Caste Certificate Application",
+  "text": "Caste certificate is an official document that certifies a person's caste and is required to avail reservation benefits in education, jobs, and government schemes.",
+
+  "steps": [
+    "Visit the state government service portal or local Tehsil office",
+    "Fill the caste certificate application form",
+    "Upload or submit required documents",
+    "Submit the application",
+    "Verification by local authorities",
+    "Certificate issued after approval"
+  ],
+
+  "documents": [
+    "Identity proof (Aadhaar card, voter ID)",
+    "Address proof",
+    "Caste proof of self or family",
+    "Affidavit if required",
+    "Passport size photographs"
+  ],
+
+  "eligibility": "Citizens belonging to Scheduled Castes (SC), Scheduled Tribes (ST), or Other Backward Classes (OBC) as per government records",
+
+  "source": "https://www.india.gov.in"
+},
+{
+  "title": "Caste Validity Certificate",
+  "text": "Caste validity certificate confirms the authenticity of the caste certificate and is often required for education and government employment.",
+
+  "steps": [
+    "Apply on state validity portal",
+    "Submit caste certificate and supporting documents",
+    "Attend verification hearing if required",
+    "Scrutiny by Caste Verification Committee",
+    "Receive validity certificate after approval"
+  ],
+
+  "documents": [
+    "Original caste certificate",
+    "School records",
+    "Birth certificate",
+    "Family caste documents",
+    "Identity proof"
+  ],
+
+  "eligibility": "Individuals who already possess a caste certificate and require official validation",
+
+  "source": "https://www.maharashtra.gov.in"
+}
+
+]

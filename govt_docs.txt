@@ -1,0 +1,91 @@
+Aadhaar is a 12-digit unique identity number issued by UIDAI to residents of India. It serves as proof of identity and address. Aadhaar enrollment requires biometric and demographic data.
+
+PAN (Permanent Account Number) is issued by the Income Tax Department of India. It is required for filing income tax returns, opening bank accounts, and financial transactions.
+
+Passport is an official travel document issued by the Government of India that allows international travel. Applicants must submit identity and address proof and attend an appointment at a passport office.
+
+Driving License is issued by the Regional Transport Office (RTO) and authorizes an individual to drive motor vehicles. Applicants must pass a driving test.
+
+Voter ID (EPIC) is issued by the Election Commission of India and allows citizens to vote in elections. It also serves as identity proof.
+
+Birth certificate is an official record of a person's birth issued by municipal authorities. It is required for school admission, passport application, and other legal purposes.
+
+Death certificate is issued by local municipal authorities to certify the death of a person. It is required for legal and administrative purposes.
+
+Marriage certificate is issued by the Registrar of Marriages and legally validates a marriage. It is required for visa applications and legal matters.
+
+Income certificate is issued by state government authorities to certify an individual's annual income. It is required for scholarships, reservations, and government schemes.
+
+Caste certificate certifies that a person belongs to a particular caste such as SC, ST, or OBC. It is issued by state authorities and required for reservation benefits.
+
+Domicile certificate proves that a person is a resident of a particular state. It is required for state-level education and employment benefits.
+
+Ration card is issued by state governments and allows families to purchase subsidized food grains under the Public Distribution System.
+
+Ayushman Bharat Card provides health insurance coverage under the Pradhan Mantri Jan Arogya Yojana (PM-JAY) for economically weaker sections.
+
+PM Kisan scheme provides financial assistance to farmers through direct benefit transfer. Eligible farmers receive periodic payments.
+
+Scholarship schemes are offered by central and state governments to support students from economically weaker sections and reserved categories.
+
+Senior Citizen Card provides benefits and concessions to elderly citizens, including travel discounts and priority services.
+
+Disability Certificate is issued to individuals with disabilities and enables access to government benefits and reservations.
+
+Labour Card is issued to registered workers and provides access to welfare schemes, insurance, and financial assistance.
+
+Vehicle Registration Certificate (RC) proves ownership of a motor vehicle and is issued by the Regional Transport Office.
+
+Police Clearance Certificate (PCC) certifies that an individual has no criminal record and is required for employment or immigration.
+
+Property documents such as land records prove ownership of land or property and are maintained by state revenue departments.
+
+Water and electricity connections are provided by local municipal authorities and require proof of residence.
+
+Business registration certificates such as GST registration are issued to businesses for tax compliance and legal operation.
+
+GST (Goods and Services Tax) registration is mandatory for businesses exceeding a specified turnover and allows collection of GST.
+
+Startup India registration provides benefits to eligible startups including tax exemptions and funding opportunities.
+
+MSME registration classifies businesses as Micro, Small, or Medium Enterprises and provides financial and policy support.
+
+Pension schemes provide financial support to retired individuals or eligible citizens under various government programs.
+
+Unemployment allowance schemes provide temporary financial assistance to unemployed individuals meeting eligibility criteria.
+
+Digital India initiatives promote digital services, online governance, and digital literacy across the country.
+
+DigiLocker is a digital platform that allows citizens to store and access government-issued documents electronically.
+
+UMANG app provides access to multiple government services through a single mobile platform.
+
+National Health ID (ABHA) is a unique health identifier under the Ayushman Bharat Digital Mission.
+
+e-Shram card is issued to unorganized workers and provides access to social security benefits.
+
+Farmer registration enables farmers to access subsidies, crop insurance, and government schemes.
+
+Crop insurance schemes provide financial protection to farmers against crop loss due to natural disasters.
+
+Public grievance portals allow citizens to file complaints regarding government services and track resolution status.
+
+RTI (Right to Information) allows citizens to request information from public authorities under the RTI Act.
+
+Police FIR registration can be done at police stations or online portals depending on the state.
+
+Court services include filing cases, checking case status, and accessing legal aid services.
+
+Education certificates such as transfer certificates and migration certificates are issued by schools or universities.
+
+Railway concessions are available for students, senior citizens, and persons with disabilities.
+
+Healthcare services are provided through government hospitals and primary health centers.
+
+Social welfare schemes provide assistance to vulnerable populations including women, children, and elderly citizens.
+
+Employment exchanges help job seekers register and access government job opportunities.
+
+Skill development programs provide training to improve employability under schemes like Skill India.
+
+Housing schemes such as Pradhan Mantri Awas Yojana provide affordable housing to eligible citizens.

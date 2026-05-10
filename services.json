@@ -1,0 +1,53 @@
+{
+  "aadhaar": {
+    "name": "Aadhaar Card",
+    "description": "Aadhaar is a 12-digit unique identity number issued by UIDAI.",
+    "steps": [
+      "Visit UIDAI website",
+      "Book appointment at Aadhaar center",
+      "Carry identity and address proof",
+      "Complete biometric verification"
+    ],
+    "documents": [
+      "Proof of Identity",
+      "Proof of Address",
+      "Birth Certificate (if required)"
+    ],
+    "website": "https://uidai.gov.in"
+  },
+
+  "passport": {
+    "name": "Passport",
+    "description": "Passport is an official travel document issued by Government of India.",
+    "steps": [
+      "Register on passportindia.gov.in",
+      "Fill application form",
+      "Pay fee online",
+      "Schedule appointment",
+      "Visit passport office"
+    ],
+    "documents": [
+      "Address proof",
+      "Birth certificate",
+      "Photo ID"
+    ],
+    "website": "https://passportindia.gov.in"
+  },
+
+  "pan": {
+    "name": "PAN Card",
+    "description": "Permanent Account Number issued by Income Tax Department.",
+    "steps": [
+      "Apply online at incometax.gov.in",
+      "Fill PAN application form",
+      "Upload documents",
+      "Pay processing fee"
+    ],
+    "documents": [
+      "Identity proof",
+      "Address proof",
+      "Date of birth proof"
+    ],
+    "website": "https://www.incometax.gov.in"
+  }
+}

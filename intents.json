@@ -1,0 +1,25 @@
+{
+  "intents": [
+    {
+      "tag": "aadhaar",
+      "patterns": ["aadhaar", "aadhar card", "UIDAI", "आधार कार्ड"],
+      "responses": [
+        "Apply for Aadhaar at uidai.gov.in. Carry ID and address proof."
+      ]
+    },
+    {
+      "tag": "pan",
+      "patterns": ["PAN card", "pan apply", "permanent account number"],
+      "responses": [
+        "Apply for PAN card at incometax.gov.in with identity proof."
+      ]
+    },
+    {
+      "tag": "passport",
+      "patterns": ["passport", "passport apply", "travel document"],
+      "responses": [
+        "Apply for passport at passportindia.gov.in with required documents."
+      ]
+    }
+  ]
+}

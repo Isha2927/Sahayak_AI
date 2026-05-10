@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SAHAYAK AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- ================= Sidebar ================= -->
+    <div class="sidebar">
+        <h2>SAHAYAK AI</h2>
+        <button onclick="newChat()">+ New Chat</button>
+        <div id="history"></div>
+    </div>
+
+
+    <!-- ================= Main Chat Area ================= -->
+    <div class="main">
+
+        <!-- ⭐ Top Toolbar -->
+        <div class="top-bar">
+
+            <h3>AI Public Service Assistant</h3>
+
+            <!-- Upload -->
+            <form action="/upload" method="post" enctype="multipart/form-data" class="upload-form">
+
+                <input type="file"
+                       name="file"
+                       id="fileInput"
+                       accept="application/pdf"
+                       hidden
+                       required>
+
+                <label for="fileInput" class="upload-btn">📄 Choose PDF</label>
+
+                <button type="submit" class="submit-btn">Upload</button>
+
+            </form>
+
+        </div>
+
+
+        <!-- Chat Messages -->
+        <div id="chat-box"></div>
+
+
+
+
+        <!-- Input Area -->
+        <div class="input-area">
+            <input id="user-input"
+                   type="text"
+                   placeholder="Ask about PAN, Aadhaar, schemes...">
+
+            <button onclick="sendMessage()">Send</button>
+            <button onclick="startVoice()">🎤</button>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
